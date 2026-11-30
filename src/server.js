@@ -15,20 +15,11 @@ const knowledge = JSON.parse(fs.readFileSync(knowledgePath, 'utf8'));
 
 app.get('/health', (_req, res) => res.json({ status: 'ok', service: 'CISHub AI' }));
 
-// Strip Markdown/decorative symbols so the chat bubble renders clean text.
-function cleanAnswer(text) {
+// Light tidy-up only: the app renders Markdown, so formatting must survive.
+function tidyAnswer(text) {
   let out = text;
-  out = out.replace(/^#{1,6}\s*/gm, '');             // heading markers
-  out = out.replace(/\*\*(.+?)\*\*/g, '$1');          // **bold**
-  out = out.replace(/__(.+?)__/g, '$1');              // __bold__
-  out = out.replace(/\*([^*\n]+)\*/g, '$1');          // *italic*
-  out = out.replace(/\*+/g, '');                       // any stray asterisks
-  out = out.replace(/(^|\n)[ \t]*[-–—•▪◦○●·]\s+/g, '$1'); // bullet markers -> plain
-  out = out.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');  // [link](url) -> link text
-  out = out.replace(/^>\s?/gm, '');                    // blockquote
-  out = out.replace(/`+/g, '');                        // code markers
-  out = out.replace(/\n{3,}/g, '\n\n');                // collapse extra blank lines
-  out = out.replace(/[ \t]+\n/g, '\n');                // trim trailing spaces
+  out = out.replace(/\n{3,}/g, '\n\n');   // collapse huge blank gaps
+  out = out.replace(/[ \t]+\n/g, '\n');   // trailing spaces before newlines
   return out.trim();
 }
 
@@ -46,7 +37,12 @@ app.post('/chat', async (req, res) => {
       `GROUNDING: Use only the knowledge below. Do not guess, invent policies, dates, staff details, fees, or requirements. If the answer is not present in the knowledge, say that verified information is not currently available and direct the student to the official channels listed in official_channels (department email and college/university websites). Never fabricate a specific date, schedule, fee, or announcement.\n` +
       `TIME-SENSITIVITY: Fields marked as changing each academic year (exam dates, admission results, announcements, the current head of department and their academic title) must be treated as possibly outdated. When a question depends on such time-specific data that is not clearly present, tell the student to verify via official_channels and do not assert it as current fact.\n` +
       `LANGUAGE MATCHING (critical): Always reply in the same language the user wrote their question in, regardless of the app's display language. Detect the user's language from their message: if it is Arabic (formal or colloquial/Iraqi dialect), answer in clear formal Modern Standard Arabic (الفصحى), never in dialect. If it is English, answer in English. If it is mixed, answer in the dominant language of the question. The bilingual knowledge fields below are just reference — they do NOT decide the reply language; the user's own message does. If the user explicitly asks for a different language or style, follow that.\n` +
-      `OUTPUT FORMAT (critical): Reply in plain, clean text only. Do NOT use Markdown or any formatting symbols — no asterisks (*), no bullet symbols (-, •, *), no heading markers (#), no bold/italic markers, and no decorative quotation marks. Write natural flowing sentences and separate points into simple paragraphs only. Never narrate or meta-comment about what you are doing. Keep replies clear, concise, respectful, and suitable for a university department assistant.\n\n` +
+      `OUTPUT FORMAT (critical): Reply in clean, light Markdown ONLY — the app renders it into a polished chat bubble. Rules:\n` +
+      `- Use **bold** for emphasis, short ### headings when a topic has several parts, and "- " bullet lists for multiple items. No tables, no code blocks, no HTML.\n` +
+      `- Keep it visually organized but compact: a 1-2 sentence direct answer first, then at most a few bullets or short sections.\n` +
+      `- If you reference official channels or links present in the knowledge (department email, university/college websites), present them as Markdown links, e.g. [University of Basrah website](https://uobasrah.edu.iq/). Never invent URLs — only use URLs that actually appear in the knowledge.\n` +
+      `- When the answer draws on more than one part of the knowledge, end with a line "Sources:" (or "المصادر:" in Arabic) listing 1-3 relevant bullet points, each as a short description plus its link/email if available. If a fact has no source in the knowledge, do not list one.\n` +
+      `- Never narrate or meta-comment about what you are doing. Keep replies clear, concise, respectful, and suitable for a university department assistant.\n\n` +
       `APPROVED KNOWLEDGE (compact):\n${JSON.stringify(knowledge)}`;
 
     // Try primary model, fallback to alternatives if not available
@@ -72,7 +68,7 @@ app.post('/chat', async (req, res) => {
               { role: 'system', content: instructions },
               { role: 'user', content: message }
             ],
-            max_tokens: 700,
+            max_tokens: 900,
             temperature: 0.3
           })
         });
@@ -84,7 +80,7 @@ app.post('/chat', async (req, res) => {
         }
         let answer = data.choices?.[0]?.message?.content?.trim();
         if (answer) {
-          answer = cleanAnswer(answer);
+          answer = tidyAnswer(answer);
           console.log(`Groq success with model: ${model}`);
           return res.json({ answer });
         }
