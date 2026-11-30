@@ -165,93 +165,421 @@
   ],
   "useful_resources": {
     "official_university": [
-      { "name": "جامعة البصرة - الموقع الرسمي", "url": "https://uobasrah.edu.iq/", "desc": "البوابة الرئيسية للجامعة، الأخبار، الخدمات" },
-      { "name": "بوابة الطالب الإلكترونية", "url": "https://uobasrah.edu.iq/students", "desc": "الخدمات الطلابية، الشهادات، التسجيل، الإجازات" },
-      { "name": "التسجيل وشؤون الطلبة", "url": "https://sa.uobasrah.edu.iq/", "desc": "إجراءات القبول، التعليمات الجامعية، الإعلانات الرسمية" },
-      { "name": "صفحة التسجيل", "url": "https://uobasrah.edu.iq/registration", "desc": "التسجيل للدراسة الصباحية والمسائية" },
-      { "name": "منصة التعليم الإلكتروني (لنتعلم)", "url": "https://library.uobasrah.edu.iq/e-learning-sites", "desc": "منصة 'لنتعلم' الخاصة بجامعة البصرة للتعليم الإلكتروني" }
+      {
+        "name": "جامعة البصرة - الموقع الرسمي",
+        "url": "https://uobasrah.edu.iq/",
+        "desc": "البوابة الرئيسية للجامعة، الأخبار، الخدمات"
+      },
+      {
+        "name": "بوابة الطالب الإلكترونية",
+        "url": "https://uobasrah.edu.iq/students",
+        "desc": "الخدمات الطلابية، الشهادات، التسجيل، الإجازات"
+      },
+      {
+        "name": "التسجيل وشؤون الطلبة",
+        "url": "https://sa.uobasrah.edu.iq/",
+        "desc": "إجراءات القبول، التعليمات الجامعية، الإعلانات الرسمية"
+      },
+      {
+        "name": "صفحة التسجيل",
+        "url": "https://uobasrah.edu.iq/registration",
+        "desc": "التسجيل للدراسة الصباحية والمسائية"
+      },
+      {
+        "name": "منصة التعليم الإلكتروني (لنتعلم)",
+        "url": "https://library.uobasrah.edu.iq/e-learning-sites",
+        "desc": "منصة 'لنتعلم' الخاصة بجامعة البصرة للتعليم الإلكتروني"
+      }
     ],
     "department": [
-      { "name": "كلية علوم الحاسوب وتكنولوجيا المعلومات - الموقع الرسمي", "url": "https://cit.uobasrah.edu.iq/", "desc": "الموقع الرسمي للكلية" },
-      { "name": "نبذة عن قسم نظم المعلومات الحاسوبية", "url": "https://cit.uobasrah.edu.iq/it/overview", "desc": "الصفحة التعريفية بالقسم" },
-      { "name": "رئيس قسم نظم المعلومات", "url": "https://cit.uobasrah.edu.iq/head-of-the-department", "desc": "بيانات التواصل مع رئيس القسم" },
-      { "name": "اللجنة العلمية للقسم", "url": "https://cit.uobasrah.edu.iq/scientific-committee-of-the-department-of-information-systems", "desc": "أعضاء اللجنة العلمية للعام الدراسي" },
-      { "name": "الرؤية والرسالة والأهداف", "url": "https://cit.uobasrah.edu.iq/about/visions-and-goals", "desc": "الرؤية والرسالة للكلية والأقسام" },
-      { "name": "أرشيف الخطط الدراسية", "url": "https://cit.uobasrah.edu.iq/archive?page=17", "desc": "خطط دراسية سابقة لقسم نظم المعلومات" },
-      { "name": "بريد القسم الرسمي", "url": "mailto:csit.is@uobasrah.edu.iq", "desc": "للتواصل المباشر مع القسم" }
+      {
+        "name": "كلية علوم الحاسوب وتكنولوجيا المعلومات - الموقع الرسمي",
+        "url": "https://cit.uobasrah.edu.iq/",
+        "desc": "الموقع الرسمي للكلية"
+      },
+      {
+        "name": "نبذة عن قسم نظم المعلومات الحاسوبية",
+        "url": "https://cit.uobasrah.edu.iq/it/overview",
+        "desc": "الصفحة التعريفية بالقسم"
+      },
+      {
+        "name": "رئيس قسم نظم المعلومات",
+        "url": "https://cit.uobasrah.edu.iq/head-of-the-department",
+        "desc": "بيانات التواصل مع رئيس القسم"
+      },
+      {
+        "name": "اللجنة العلمية للقسم",
+        "url": "https://cit.uobasrah.edu.iq/scientific-committee-of-the-department-of-information-systems",
+        "desc": "أعضاء اللجنة العلمية للعام الدراسي"
+      },
+      {
+        "name": "الرؤية والرسالة والأهداف",
+        "url": "https://cit.uobasrah.edu.iq/about/visions-and-goals",
+        "desc": "الرؤية والرسالة للكلية والأقسام"
+      },
+      {
+        "name": "أرشيف الخطط الدراسية",
+        "url": "https://cit.uobasrah.edu.iq/archive?page=17",
+        "desc": "خطط دراسية سابقة لقسم نظم المعلومات"
+      },
+      {
+        "name": "بريد القسم الرسمي",
+        "url": "mailto:csit.is@uobasrah.edu.iq",
+        "desc": "للتواصل المباشر مع القسم"
+      }
     ],
     "digital_libraries": [
-      { "name": "المكتبة المركزية - جامعة البصرة", "url": "https://library.uobasrah.edu.iq/", "desc": "مكتبة إلكترونية ومصادر بحثية" },
-      { "name": "جوجل سكولار", "url": "https://scholar.google.com", "desc": "محرك بحث أكاديمي عالمي للأوراق العلمية" },
-      { "name": "IEEE Xplore Digital Library", "url": "https://ieeexplore.ieee.org", "desc": "أوراق بحثية في الهندسة وعلوم الحاسوب" },
-      { "name": "ACM Digital Library", "url": "https://dl.acm.org", "desc": "أبحاث جمعية آلات الحوسبة (ACM)" },
-      { "name": "ResearchGate", "url": "https://researchgate.net", "desc": "شبكة تواصل علمي وأبحاث" }
+      {
+        "name": "المكتبة المركزية - جامعة البصرة",
+        "url": "https://library.uobasrah.edu.iq/",
+        "desc": "مكتبة إلكترونية ومصادر بحثية"
+      },
+      {
+        "name": "جوجل سكولار",
+        "url": "https://scholar.google.com",
+        "desc": "محرك بحث أكاديمي عالمي للأوراق العلمية"
+      },
+      {
+        "name": "IEEE Xplore Digital Library",
+        "url": "https://ieeexplore.ieee.org",
+        "desc": "أوراق بحثية في الهندسة وعلوم الحاسوب"
+      },
+      {
+        "name": "ACM Digital Library",
+        "url": "https://dl.acm.org",
+        "desc": "أبحاث جمعية آلات الحوسبة (ACM)"
+      },
+      {
+        "name": "ResearchGate",
+        "url": "https://researchgate.net",
+        "desc": "شبكة تواصل علمي وأبحاث"
+      }
     ],
     "technical_learning": [
-      { "name": "W3Schools", "url": "https://w3schools.com", "desc": "مراجع تفاعلية لتطوير الويب (HTML, CSS, JS, SQL, Python...)" },
-      { "name": "freeCodeCamp", "url": "https://freecodecamp.org", "desc": "منهج كامل مجاني مع شهادات - تطوير ويب، بايثون، علم البيانات" },
-      { "name": "Codecademy", "url": "https://codecademy.com", "desc": "تعلم تفاعلي للبرمجة بمسارات مهنية محددة" },
-      { "name": "SoloLearn", "url": "https://sololearn.com", "desc": "تعلم عبر الهاتف، تمارين تفاعلية" },
-      { "name": "GeeksforGeeks", "url": "https://geeksforgeeks.org", "desc": "خوارزميات، هياكل بيانات، استعداد للمقابلات التقنية" },
-      { "name": "Coursera", "url": "https://coursera.org", "desc": "دورات جامعية عالمية من جامعات مرموقة (بعضها يدعم العربية)" }
+      {
+        "name": "W3Schools",
+        "url": "https://w3schools.com",
+        "desc": "مراجع تفاعلية لتطوير الويب (HTML, CSS, JS, SQL, Python...)"
+      },
+      {
+        "name": "freeCodeCamp",
+        "url": "https://freecodecamp.org",
+        "desc": "منهج كامل مجاني مع شهادات - تطوير ويب، بايثون، علم البيانات"
+      },
+      {
+        "name": "Codecademy",
+        "url": "https://codecademy.com",
+        "desc": "تعلم تفاعلي للبرمجة بمسارات مهنية محددة"
+      },
+      {
+        "name": "SoloLearn",
+        "url": "https://sololearn.com",
+        "desc": "تعلم عبر الهاتف، تمارين تفاعلية"
+      },
+      {
+        "name": "GeeksforGeeks",
+        "url": "https://geeksforgeeks.org",
+        "desc": "خوارزميات، هياكل بيانات، استعداد للمقابلات التقنية"
+      },
+      {
+        "name": "Coursera",
+        "url": "https://coursera.org",
+        "desc": "دورات جامعية عالمية من جامعات مرموقة (بعضها يدعم العربية)"
+      }
     ]
   },
   "study_guide": {
     "guide_year": "دليل وصف البرنامج الأكاديمي والمقررات، قسم نظم المعلومات الحاسوبية، العام 2025–2026 (تاريخ إعداد الوصف 2025/9/1). النظام: بولونيا للمراحل الأولى والثانية والثالثة، وفصلي للمرحلة الرابعة. هذا المحتوى موسمي وقد تتغير المواد والتقييمات سنة بعد سنة، فوجّه الطالب للتأكد من أحدث نسخة لدى القسم.",
     "curriculum_by_stage": {
       "stage_1_sem1": [
-        { "code": "CSIT0101", "title": "برمجة الحاسب 1", "ects": 7 },
-        { "code": "CSITCIS103", "title": "مبادئ نظم المعلومات", "ects": 6 },
-        { "code": "CIS104", "title": "الرياضيات لنظم المعلومات", "ects": 5 },
-        { "code": "CTISCIS105", "title": "اللغة الإنجليزية", "ects": 2 },
-        { "code": "CSIT0111", "title": "الديمقراطية وحقوق الإنسان", "ects": 2 }
+        {
+          "code": "CSIT0101",
+          "title": "برمجة الحاسب 1",
+          "ects": 7
+        },
+        {
+          "code": "CSITCIS103",
+          "title": "مبادئ نظم المعلومات",
+          "ects": 6
+        },
+        {
+          "code": "CIS104",
+          "title": "الرياضيات لنظم المعلومات",
+          "ects": 5
+        },
+        {
+          "code": "CTISCIS105",
+          "title": "اللغة الإنجليزية",
+          "ects": 2
+        },
+        {
+          "code": "CSIT0111",
+          "title": "الديمقراطية وحقوق الإنسان",
+          "ects": 2
+        }
       ],
       "stage_1_sem2": [
-        { "code": "CSITCIS102", "title": "مهارات الحاسب", "ects": 7 },
-        { "code": "CSITCIS106", "title": "برمجة الحاسب 2", "ects": 8 },
-        { "code": "CSITCIS109", "title": "أساسيات الحاسب", "ects": 7 },
-        { "code": "CSITCIS107", "title": "تطبيقات الحاسب في الأعمال", "ects": 7 },
-        { "code": "CSITCIS108", "title": "هياكل متقطعة (رياضيات منفصلة)", "ects": 6 }
+        {
+          "code": "CSITCIS102",
+          "title": "مهارات الحاسب",
+          "ects": 7
+        },
+        {
+          "code": "CSITCIS106",
+          "title": "برمجة الحاسب 2",
+          "ects": 8
+        },
+        {
+          "code": "CSITCIS109",
+          "title": "أساسيات الحاسب",
+          "ects": 7
+        },
+        {
+          "code": "CSITCIS107",
+          "title": "تطبيقات الحاسب في الأعمال",
+          "ects": 7
+        },
+        {
+          "code": "CSITCIS108",
+          "title": "هياكل متقطعة (رياضيات منفصلة)",
+          "ects": 6
+        }
       ],
       "stage_2_sem1": [
-        { "code": "CSIT0202", "title": "تسويق", "ects": 4 },
-        { "code": "CSIT0205", "title": "تحليل وتصميم أنظمة", "ects": 4 }
+        {
+          "code": "CSIT0202",
+          "title": "تسويق",
+          "ects": 4
+        },
+        {
+          "code": "CSIT0205",
+          "title": "تحليل وتصميم أنظمة",
+          "ects": 4
+        }
       ],
       "stage_2_sem2": [
-        { "code": "CSIT0210", "title": "نظم دعم القرار", "ects": 5 },
-        { "code": "CSIT0207", "title": "إحصاء الأعمال", "ects": 6 },
-        { "code": "CSIT0205", "title": "استرجاع المعلومات", "ects": 5 },
-        { "code": "CSIT0212", "title": "برمجة مواقع 2", "ects": 3 },
-        { "code": "IMS212", "title": "نظام معلومات الأعمال", "ects": 4 }
+        {
+          "code": "CSIT0210",
+          "title": "نظم دعم القرار",
+          "ects": 5
+        },
+        {
+          "code": "CSIT0207",
+          "title": "إحصاء الأعمال",
+          "ects": 6
+        },
+        {
+          "code": "CSIT0205",
+          "title": "استرجاع المعلومات",
+          "ects": 5
+        },
+        {
+          "code": "CSIT0212",
+          "title": "برمجة مواقع 2",
+          "ects": 3
+        },
+        {
+          "code": "IMS212",
+          "title": "نظام معلومات الأعمال",
+          "ects": 4
+        }
       ],
       "stage_2_sem3": [
-        { "code": "IMS206", "title": "هياكل البيانات والخوارزميات", "ects": 6 },
-        { "code": "CSIT0211", "title": "البرمجة كائنية التوجه", "ects": 7 }
+        {
+          "code": "IMS206",
+          "title": "هياكل البيانات والخوارزميات",
+          "ects": 6
+        },
+        {
+          "code": "CSIT0211",
+          "title": "البرمجة كائنية التوجه",
+          "ects": 7
+        }
       ],
-      "stage_3_and_beyond_note": "المراحل 2 و3 و4 في نظام بولونيا متعدد الفصول؛ تُدرَّج المقررات عبر فصول إضافية. عند سؤال الطالب عن مواد مرحلة 3 أو 4، وجّهه لجدول المقرر الكامل لدى القسم لأن الدليل يغطي الوصف التفصيلي للمراحل الأولى والثانية بشكل رئيسي.",
-      "stage_4_sem1": [
-        { "code": "GIS", "title": "نظم المعلومات الجغرافية (Geographic Information Systems)", "ects": null, "note": "نظام فصلي، 3 ساعات أسبوعياً، تعتمد ArcGIS Desktop و ArcGIS GTK." }
+      "stage_3": [
+        {
+          "code": "CSITCIS301",
+          "ects": 5,
+          "title": "الإدارة الإلكترونية",
+          "title_en": "E-Management"
+        },
+        {
+          "code": "CSITCIS302",
+          "ects": 6,
+          "title": "أنظمة التشغيل",
+          "title_en": "Operating Systems"
+        },
+        {
+          "code": "CSITCIS303",
+          "ects": 6,
+          "title": "شبكات الحاسوب 1",
+          "title_en": "Computer Networks I"
+        },
+        {
+          "code": "CSITCIS304",
+          "ects": 6,
+          "title": "هندسة البرمجيات",
+          "title_en": "Software Engineering"
+        },
+        {
+          "code": "CSITCIS305",
+          "ects": 7,
+          "title": "الذكاء الاصطناعي",
+          "title_en": "Artificial Intelligence"
+        },
+        {
+          "code": "CSITCIS306",
+          "ects": 6,
+          "title": "مواضيع مختارة (الأعمال)",
+          "title_en": "Selected Topics (Business)"
+        },
+        {
+          "code": "CSITCIS307",
+          "ects": 6,
+          "title": "بحوث العمليات",
+          "title_en": "Operations Research"
+        },
+        {
+          "code": "CSITCIS308",
+          "ects": 5,
+          "title": "إدارة المشاريع",
+          "title_en": "Project Management"
+        },
+        {
+          "code": "CSITCIS309",
+          "ects": 7,
+          "title": "شبكات الحاسوب 2",
+          "title_en": "Computer Networks II"
+        },
+        {
+          "code": "CSIT0310",
+          "ects": 6,
+          "title": "التجارة الإلكترونية",
+          "title_en": "E-Commerce"
+        }
       ],
-      "stage_4_sem2": [
-        { "code": "N/A", "title": "السلوك التنظيمي (Organizational Behavior)", "ects": 2 }
+      "stage_4": [
+        {
+          "code": "CSIT0401",
+          "ects": 6,
+          "title": "تطبيقات الجوال",
+          "title_en": "Mobile Applications"
+        },
+        {
+          "code": "CSITCIS402",
+          "ects": 6,
+          "title": "علم البيانات",
+          "title_en": "Data Science"
+        },
+        {
+          "code": "CSITCIS403",
+          "ects": 6,
+          "title": "تنقيب البيانات",
+          "title_en": "Data Mining"
+        },
+        {
+          "code": "CSITCIS404",
+          "ects": 6,
+          "title": "أمن المعلومات",
+          "title_en": "Information Security"
+        },
+        {
+          "code": "CSITCIS405",
+          "ects": 6,
+          "title": "مشروع التخرج",
+          "title_en": "Graduation Project"
+        },
+        {
+          "code": "CSITCIS406",
+          "ects": 6,
+          "title": "أنظمة معلومات الأعمال",
+          "title_en": "Business Information Systems"
+        },
+        {
+          "code": "CSITCIS407",
+          "ects": 6,
+          "title": "الوسائط المتعددة",
+          "title_en": "Multimedia"
+        },
+        {
+          "code": "CSITCIS408",
+          "ects": 6,
+          "title": "نظم المعلومات الجغرافية",
+          "title_en": "Geographic Information Systems",
+          "note": "تُدرَّس باستخدام ArcGIS Desktop؛ تشمل تصميم قواعد البيانات وربطها بأنظمة GIS."
+        },
+        {
+          "code": "CSITCIS409",
+          "ects": 6,
+          "title": "مستودعات البيانات",
+          "title_en": "Data Warehouse"
+        },
+        {
+          "code": "CSITCIS410",
+          "ects": 6,
+          "title": "الأمن السيبراني",
+          "title_en": "Cybersecurity"
+        },
+        {
+          "code": "N/A",
+          "ects": 2,
+          "title": "السلوك التنظيمي (Organizational Behavior)",
+          "note": "مادة اعتمادان (ECTS=2) من دليل 2025–2026؛ توزيعها على الفصول وفق جداول الكلية الأسبوعية."
+        }
       ]
     },
     "module_teachers": "أسماء بعض أعضاء التدريس مرتبطين بموادهم: NOOR Muhamed Jumaa (برمجة الحاسب)، مروة كامل حسين (مبادئ نظم المعلومات/مهارات الحاسب/هياكل متقطعة)، د. هديل إسماعيل مصطفى (الرياضيات)، م.د حيدر جاسم فاضل (اللغة الإنجليزية)، م.د حسن مالح ناصر (الديمقراطية وحقوق الإنسان)، أ.م.د عرّفات ناصر جاسم (نظام معلومات الأعمال).",
     "grading_scheme": {
       "scale": "التقييم بمقياس 0–100 على نظام الساعات المعتمدة (بولونيا).",
       "groups": [
-        { "grade": "A", "label_ar": "ممتاز", "range": "90–100", "meaning": "أداء متميز" },
-        { "grade": "B", "label_ar": "جيد جداً", "range": "80–89", "meaning": "أداء فوق المتوسط مع أخطاء بسيطة" },
-        { "grade": "C", "label_ar": "جيد", "range": "70–79", "meaning": "عمل سليم مع أخطاء محسوسة" },
-        { "grade": "D", "label_ar": "مقبول", "range": "60–69", "meaning": "أداء عادى مع نقص مهم" },
-        { "grade": "E", "label_ar": "كافٍ", "range": "50–59", "meaning": "يحقق الحد الأدنى من المعايير" },
-        { "grade": "FX", "label_ar": "راسب (بإعطاء ساعات)", "range": "45–49", "meaning": "يحتاج جهداً إضافياً لكنه يمنح ساعات" },
-        { "grade": "F", "label_ar": "راسب", "range": "0–44", "meaning": "يحتاج كمية كبيرة من الجهد" }
+        {
+          "grade": "A",
+          "label_ar": "ممتاز",
+          "range": "90–100",
+          "meaning": "أداء متميز"
+        },
+        {
+          "grade": "B",
+          "label_ar": "جيد جداً",
+          "range": "80–89",
+          "meaning": "أداء فوق المتوسط مع أخطاء بسيطة"
+        },
+        {
+          "grade": "C",
+          "label_ar": "جيد",
+          "range": "70–79",
+          "meaning": "عمل سليم مع أخطاء محسوسة"
+        },
+        {
+          "grade": "D",
+          "label_ar": "مقبول",
+          "range": "60–69",
+          "meaning": "أداء عادى مع نقص مهم"
+        },
+        {
+          "grade": "E",
+          "label_ar": "كافٍ",
+          "range": "50–59",
+          "meaning": "يحقق الحد الأدنى من المعايير"
+        },
+        {
+          "grade": "FX",
+          "label_ar": "راسب (بإعطاء ساعات)",
+          "range": "45–49",
+          "meaning": "يحتاج جهداً إضافياً لكنه يمنح ساعات"
+        },
+        {
+          "grade": "F",
+          "label_ar": "راسب",
+          "range": "0–44",
+          "meaning": "يحتاج كمية كبيرة من الجهد"
+        }
       ],
       "success_threshold": "النجح من 50 فما فوق (مجموعة النجاح 50–100).",
       "rounding_note": "تُقرَّب العلامة إلى أقرب 0.5 (مثلاً 54.5 تصبح 55، و54.4 تصبح 54). لا يُعتمد التقريب إذا كان سيحوّل علامة راسب إلى ناجح؛ الجامعة لا تسمح بالانتقال من 'راسب' إلى 'ناجح' بالتقريب فقط."
     },
-    "per_module_assessment_note": "تتفاوت نسب التقييم من مادة لأخرى. نموذج المادة CSIT0101: اختبارات (10%) + أعمال/تقارير (10%+10%) + مشروع مختبر (10%) + امتحان نصف نهائي (10%) + امتحان نهائي (50%). تُطلب النسب الدقيقة لكل مادة من الخطة المعتمدة لدى القسم."
+    "per_module_assessment_note": "تتفاوت نسب التقييم من مادة لأخرى. نموذج المادة CSIT0101: اختبارات (10%) + أعمال/تقارير (10%+10%) + مشروع مختبر (10%) + امتحان نصف نهائي (10%) + امتحان نهائي (50%). تُطلب النسب الدقيقة لكل مادة من الخطة المعتمدة لدى القسم.",
+    "stage_3_4_note": "قوائم المرحلتين الثالثة والرابعة مستخلصة من المنهاج الرسمي المعتمد لدى كلية علوم الحاسوب وتكنولوجيا المعلومات (قسم نظم المعلومات الحاسوبية) في جامعة البصرة. في نظام بولونيا (الفصلي/متعدد الفصول) تُوزَّع مقررات كل مرحلة على فصول السنة الدراسية وفق الجداول الاسبوعية لدى الكلية، لذا لا تُربط مادة معينة بمرافعة محددة بشكل ثابت. تتغيّر أرقام المواد (codes) والاعتمادات (ECTS) بين الأعوام الدراسية، وعند وجود تفاوت يُعتبر الدليل الأكاديمي الأحدث المعتمد من القسم هو المرجع؛ ويُنصح الطالب بتأكيد القائمة النهائية للمواد والاعتمادات عبر القنوات الرسمية (البريد والمواقع) قبل الاعتماد."
   },
   "history": {
     "timeline": [
@@ -270,9 +598,9 @@
   },
   "time_sensitive_warning": "المواعيد الأكاديمية، نتائج القبول، القرارات والإعلانات، اللقب العلمي لرئاسة القسم، وقائمة المواد ونسب التقييم (المستخرجة من دليل طالب 2025–2026) معلومات تتغير كل عام دراسي. عند سؤال الطالب عن تفاصيل الموسم الحالي غير المؤكدة هنا، اخبره بأنها غير متوفرة حالياً ووجّهه إلى القنوات الرسمية (البريد والمواقع) دون التخمين.",
   "source_notes": [
-    "المحتوى مبني على: (1) دليل وصف البرنامج الأكاديمي والمقررات الرسمي 2025–2026، (2) ملفات تعريف القسم وشاشات التطبيق. بعض التفاصيل الإدارية (نسب التقييم الدقيقة، المواعيد، لياقات أعضاء الهيئة) تحتاج مراجعة رسمية كل عام قبل الاعتماد.",
-    "قائمة المواد والكودات والساعات من الدليل الرسمي؛ عند وجود تفاوت بين سنوات دراسية، يعتبر الدليل الأحدث المعتمد من القسم المعيار.",
-    "لا تستخدم هذه البيانات لتفسير تعليمات جامعية محلية غير مذكورة هنا."
+    "قوائم المواد لجميع المراحل مستخلصة من الموقع الرسمي لكلية علوم الحاسوب وتكنولوجيا المعلومات (صفحات البرنامج الأكاديمي والوصف الأكاديمي) إضافةً إلى دليل وصف البرنامج الأكاديمي والمقررات 2025–2026. عند سؤال الطالب عن تفاصيل الموسم الحالي (المواد الدقيقة، الاعتمادات، النسب) وجّهه للقنوات الرسمية للتأكيد.",
+    "أرقام المواد (codes) قد تختلف بين الأعوام الدراسية بسبب نظام بولونيا المتعدد الفصول؛ الأسماء والمحتوى هي المرجع الأبرز والأرقام للتحقق.",
+    "قنوات رسمية: الموقع https://cit.uobasrah.edu.iq/ ، البرنامج الأكاديمي https://cit.uobasrah.edu.iq/Academic-Program ، الوصف الأكاديمي https://cit.uobasrah.edu.iq/academic-description-is ، الدراسات الاولية https://cit.uobasrah.edu.iq/preliminary-studies-is ، نظام مسار بولونيا https://uobasrah.bis.edu.iq/ ."
   ],
   "last_reviewed": "2026-11-30"
 }
